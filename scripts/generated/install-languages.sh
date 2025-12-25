@@ -87,7 +87,8 @@ install_go() {
     fi
 
     # Install the tool
-    # TODO: Implement official installer for go
+    echo -e "\033[31m✖ Official installer not implemented for go\033[0m"
+    return 1
 
     # Run post-install commands if specified
     

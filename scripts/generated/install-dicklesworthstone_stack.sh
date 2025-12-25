@@ -12,7 +12,8 @@ install_ntm() {
     fi
 
     # Install the tool
-    # TODO: Implement GitHub release installer for Dicklesworthstone/ntm
+    echo -e "\033[31m✖ GitHub release installer not implemented for Dicklesworthstone/ntm\033[0m"
+    return 1
 
     # Run post-install commands if specified
     
@@ -87,7 +88,8 @@ install_beads_viewer() {
     fi
 
     # Install the tool
-    # TODO: Implement GitHub release installer for Dicklesworthstone/beads_viewer
+    echo -e "\033[31m✖ GitHub release installer not implemented for Dicklesworthstone/beads_viewer\033[0m"
+    return 1
 
     # Run post-install commands if specified
     

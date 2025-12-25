@@ -12,7 +12,7 @@ install_claude_code() {
     fi
 
     # Install the tool
-    npm install -g @anthropic-ai/claude-code
+    bun add -g @anthropic-ai/claude-code
 
     # Run post-install commands if specified
     
@@ -37,7 +37,7 @@ install_codex_cli() {
     fi
 
     # Install the tool
-    npm install -g codex-cli
+    bun add -g codex-cli
 
     # Run post-install commands if specified
     
@@ -62,7 +62,7 @@ install_gemini_cli() {
     fi
 
     # Install the tool
-    npm install -g gemini-cli
+    bun add -g gemini-cli
 
     # Run post-install commands if specified
     

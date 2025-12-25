@@ -374,7 +374,8 @@ install_go() {
     fi
 
     # Install the tool
-    # TODO: Implement official installer for go
+    echo -e "\033[31m✖ Official installer not implemented for go\033[0m"
+    return 1
 
     # Run post-install commands if specified
     
@@ -484,7 +485,8 @@ install_lazygit() {
     fi
 
     # Install the tool
-    # TODO: Implement GitHub release installer for jesseduffield/lazygit
+    echo -e "\033[31m✖ GitHub release installer not implemented for jesseduffield/lazygit\033[0m"
+    return 1
 
     # Run post-install commands if specified
     
@@ -569,7 +571,7 @@ install_claude_code() {
     fi
 
     # Install the tool
-    npm install -g @anthropic-ai/claude-code
+    bun add -g @anthropic-ai/claude-code
 
     # Run post-install commands if specified
     
@@ -594,7 +596,7 @@ install_codex_cli() {
     fi
 
     # Install the tool
-    npm install -g codex-cli
+    bun add -g codex-cli
 
     # Run post-install commands if specified
     
@@ -619,7 +621,7 @@ install_gemini_cli() {
     fi
 
     # Install the tool
-    npm install -g gemini-cli
+    bun add -g gemini-cli
 
     # Run post-install commands if specified
     
@@ -679,7 +681,8 @@ install_vault() {
     fi
 
     # Install the tool
-    # TODO: Implement official installer for vault
+    echo -e "\033[31m✖ Official installer not implemented for vault\033[0m"
+    return 1
 
     # Run post-install commands if specified
     
@@ -704,7 +707,7 @@ install_wrangler() {
     fi
 
     # Install the tool
-    npm install -g wrangler
+    bun add -g wrangler
 
     # Run post-install commands if specified
     
@@ -729,7 +732,7 @@ install_supabase() {
     fi
 
     # Install the tool
-    npm install -g supabase
+    bun add -g supabase
 
     # Run post-install commands if specified
     
@@ -754,7 +757,7 @@ install_vercel() {
     fi
 
     # Install the tool
-    npm install -g vercel
+    bun add -g vercel
 
     # Run post-install commands if specified
     
@@ -789,7 +792,8 @@ install_ntm() {
     fi
 
     # Install the tool
-    # TODO: Implement GitHub release installer for Dicklesworthstone/ntm
+    echo -e "\033[31m✖ GitHub release installer not implemented for Dicklesworthstone/ntm\033[0m"
+    return 1
 
     # Run post-install commands if specified
     
@@ -864,7 +868,8 @@ install_beads_viewer() {
     fi
 
     # Install the tool
-    # TODO: Implement GitHub release installer for Dicklesworthstone/beads_viewer
+    echo -e "\033[31m✖ GitHub release installer not implemented for Dicklesworthstone/beads_viewer\033[0m"
+    return 1
 
     # Run post-install commands if specified
     

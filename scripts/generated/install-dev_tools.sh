@@ -87,7 +87,8 @@ install_lazygit() {
     fi
 
     # Install the tool
-    # TODO: Implement GitHub release installer for jesseduffield/lazygit
+    echo -e "\033[31m✖ GitHub release installer not implemented for jesseduffield/lazygit\033[0m"
+    return 1
 
     # Run post-install commands if specified
     

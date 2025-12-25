@@ -37,7 +37,8 @@ install_vault() {
     fi
 
     # Install the tool
-    # TODO: Implement official installer for vault
+    echo -e "\033[31m✖ Official installer not implemented for vault\033[0m"
+    return 1
 
     # Run post-install commands if specified
     
@@ -62,7 +63,7 @@ install_wrangler() {
     fi
 
     # Install the tool
-    npm install -g wrangler
+    bun add -g wrangler
 
     # Run post-install commands if specified
     
@@ -87,7 +88,7 @@ install_supabase() {
     fi
 
     # Install the tool
-    npm install -g supabase
+    bun add -g supabase
 
     # Run post-install commands if specified
     
@@ -112,7 +113,7 @@ install_vercel() {
     fi
 
     # Install the tool
-    npm install -g vercel
+    bun add -g vercel
 
     # Run post-install commands if specified
     

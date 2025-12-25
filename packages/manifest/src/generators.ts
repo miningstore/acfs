@@ -24,7 +24,7 @@ export class ScriptGenerator {
         installCommand = `apt-get update && apt-get install -y ${tool.package}`;
         break;
       case 'npm':
-        installCommand = `npm install -g ${tool.package}`;
+        installCommand = `bun add -g ${tool.package}`;
         break;
       case 'cargo':
         installCommand = `cargo install ${tool.package}`;
@@ -39,10 +39,16 @@ export class ScriptGenerator {
         installCommand = `git clone ${tool.repo} ${tool.target}`;
         break;
       case 'github_release':
-        installCommand = `# TODO: Implement GitHub release installer for ${tool.repo}`;
+        installCommand = [
+          `echo -e "\\033[31m✖ GitHub release installer not implemented for ${tool.repo}\\033[0m"`,
+          'return 1'
+        ].join('\n    ');
         break;
       case 'official':
-        installCommand = `# TODO: Implement official installer for ${tool.name}`;
+        installCommand = [
+          `echo -e "\\033[31m✖ Official installer not implemented for ${tool.name}\\033[0m"`,
+          'return 1'
+        ].join('\n    ');
         break;
     }
 
