@@ -1,0 +1,230 @@
+{
+  "generated_at": "2025-12-25T03:54:33.749Z",
+  "version": "1.0.0",
+  "categories": [
+    "shell",
+    "languages",
+    "dev_tools",
+    "coding_agents",
+    "cloud",
+    "dicklesworthstone_stack"
+  ],
+  "total_tools": 35,
+  "install_modes": [
+    "vibe",
+    "safe"
+  ],
+  "tools_by_category": {
+    "shell": {
+      "description": "Modern shell environment",
+      "tool_count": 9,
+      "tools": [
+        {
+          "name": "zsh",
+          "description": "Z shell with advanced features",
+          "install_method": "apt"
+        },
+        {
+          "name": "oh-my-zsh",
+          "description": "Framework for managing Zsh configuration",
+          "install_method": "script"
+        },
+        {
+          "name": "powerlevel10k",
+          "description": "Fast and flexible Zsh theme",
+          "install_method": "git"
+        },
+        {
+          "name": "lsd",
+          "description": "Modern ls replacement with colors and icons",
+          "install_method": "cargo"
+        },
+        {
+          "name": "eza",
+          "description": "Modern ls replacement (alternative to lsd)",
+          "install_method": "cargo"
+        },
+        {
+          "name": "atuin",
+          "description": "Shell history replacement",
+          "install_method": "script"
+        },
+        {
+          "name": "fzf",
+          "description": "Command-line fuzzy finder",
+          "install_method": "git"
+        },
+        {
+          "name": "zoxide",
+          "description": "Smart cd replacement",
+          "install_method": "cargo"
+        },
+        {
+          "name": "direnv",
+          "description": "Environment variable manager",
+          "install_method": "apt"
+        }
+      ]
+    },
+    "languages": {
+      "description": "Programming language runtimes",
+      "tool_count": 4,
+      "tools": [
+        {
+          "name": "bun",
+          "description": "Fast JavaScript runtime and package manager",
+          "install_method": "script"
+        },
+        {
+          "name": "uv",
+          "description": "Fast Python package installer",
+          "install_method": "script"
+        },
+        {
+          "name": "rust",
+          "description": "Rust programming language",
+          "install_method": "script"
+        },
+        {
+          "name": "go",
+          "description": "Go programming language",
+          "install_method": "official"
+        }
+      ]
+    },
+    "dev_tools": {
+      "description": "Development utilities",
+      "tool_count": 6,
+      "tools": [
+        {
+          "name": "tmux",
+          "description": "Terminal multiplexer",
+          "install_method": "apt"
+        },
+        {
+          "name": "ripgrep",
+          "description": "Fast text search tool",
+          "install_method": "apt"
+        },
+        {
+          "name": "ast-grep",
+          "description": "Structural search and replace tool",
+          "install_method": "cargo"
+        },
+        {
+          "name": "lazygit",
+          "description": "Simple terminal UI for git commands",
+          "install_method": "github_release"
+        },
+        {
+          "name": "bat",
+          "description": "Cat clone with syntax highlighting",
+          "install_method": "apt"
+        },
+        {
+          "name": "neovim",
+          "description": "Modern Vim-based editor",
+          "install_method": "apt"
+        }
+      ]
+    },
+    "coding_agents": {
+      "description": "AI coding assistants",
+      "tool_count": 3,
+      "tools": [
+        {
+          "name": "claude-code",
+          "description": "Anthropic Claude Code CLI",
+          "install_method": "npm"
+        },
+        {
+          "name": "codex-cli",
+          "description": "OpenAI Codex CLI",
+          "install_method": "npm"
+        },
+        {
+          "name": "gemini-cli",
+          "description": "Google Gemini CLI",
+          "install_method": "npm"
+        }
+      ]
+    },
+    "cloud": {
+      "description": "Cloud platform tools",
+      "tool_count": 5,
+      "tools": [
+        {
+          "name": "postgresql",
+          "description": "PostgreSQL 18 database",
+          "install_method": "apt"
+        },
+        {
+          "name": "vault",
+          "description": "HashiCorp Vault",
+          "install_method": "official"
+        },
+        {
+          "name": "wrangler",
+          "description": "Cloudflare Workers CLI",
+          "install_method": "npm"
+        },
+        {
+          "name": "supabase",
+          "description": "Supabase CLI",
+          "install_method": "npm"
+        },
+        {
+          "name": "vercel",
+          "description": "Vercel CLI",
+          "install_method": "npm"
+        }
+      ]
+    },
+    "dicklesworthstone_stack": {
+      "description": "Dicklesworthstone coordination tools (8 specialized tools)",
+      "tool_count": 8,
+      "tools": [
+        {
+          "name": "ntm",
+          "description": "Named Tmux Manager",
+          "install_method": "github_release"
+        },
+        {
+          "name": "mcp_agent_mail",
+          "description": "Multi-agent coordination system",
+          "install_method": "pip"
+        },
+        {
+          "name": "ultimate_bug_scanner",
+          "description": "Advanced bug detection tool",
+          "install_method": "pip"
+        },
+        {
+          "name": "beads_viewer",
+          "description": "Graph-aware triage engine",
+          "install_method": "github_release"
+        },
+        {
+          "name": "coding_agent_session_search",
+          "description": "Session context search tool",
+          "install_method": "pip"
+        },
+        {
+          "name": "cass_memory_system",
+          "description": "Procedural memory system",
+          "install_method": "pip"
+        },
+        {
+          "name": "coding_agent_account_manager",
+          "description": "Agent account management",
+          "install_method": "pip"
+        },
+        {
+          "name": "simultaneous_launch_button",
+          "description": "Multi-agent launch coordinator",
+          "install_method": "pip"
+        }
+      ]
+    }
+  }
+}

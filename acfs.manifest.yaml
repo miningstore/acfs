@@ -1,0 +1,287 @@
+# ACFS Manifest: Single source of truth for all installed tools
+# This file defines the complete toolchain for Agentic Coding Flywheel Setup
+
+manifest:
+  version: "1.0.0"
+  description: "Complete Ubuntu VPS setup for AI-powered development"
+  target_os: "ubuntu"
+  min_version: "22.04"
+  target_version: "25.10"
+
+install_modes:
+  vibe:
+    description: "Passwordless sudo and permissive agent flags for throwaway VPS experimentation"
+    sudo_mode: "passwordless"
+    confirmation_dialogs: false
+    safety_checks: "minimal"
+  safe:
+    description: "Standard sudo restrictions and confirmation dialogs for production-like environments"
+    sudo_mode: "standard"
+    confirmation_dialogs: true
+    safety_checks: "full"
+
+categories:
+  shell:
+    description: "Modern shell environment"
+    tools:
+      - name: "zsh"
+        description: "Z shell with advanced features"
+        install_method: "apt"
+        package: "zsh"
+        verify_command: "zsh --version"
+
+      - name: "oh-my-zsh"
+        description: "Framework for managing Zsh configuration"
+        install_method: "script"
+        url: "https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh"
+        verify_command: "test -d ~/.oh-my-zsh"
+
+      - name: "powerlevel10k"
+        description: "Fast and flexible Zsh theme"
+        install_method: "git"
+        repo: "https://github.com/romkatv/powerlevel10k.git"
+        target: "~/.oh-my-zsh/custom/themes/powerlevel10k"
+        verify_command: "test -d ~/.oh-my-zsh/custom/themes/powerlevel10k"
+
+      - name: "lsd"
+        description: "Modern ls replacement with colors and icons"
+        install_method: "cargo"
+        package: "lsd"
+        verify_command: "lsd --version"
+
+      - name: "eza"
+        description: "Modern ls replacement (alternative to lsd)"
+        install_method: "cargo"
+        package: "eza"
+        verify_command: "eza --version"
+
+      - name: "atuin"
+        description: "Shell history replacement"
+        install_method: "script"
+        url: "https://raw.githubusercontent.com/atuinsh/atuin/main/install.sh"
+        verify_command: "atuin --version"
+
+      - name: "fzf"
+        description: "Command-line fuzzy finder"
+        install_method: "git"
+        repo: "https://github.com/junegunn/fzf.git"
+        target: "~/.fzf"
+        post_install: "~/.fzf/install --all"
+        verify_command: "fzf --version"
+
+      - name: "zoxide"
+        description: "Smart cd replacement"
+        install_method: "cargo"
+        package: "zoxide"
+        verify_command: "zoxide --version"
+
+      - name: "direnv"
+        description: "Environment variable manager"
+        install_method: "apt"
+        package: "direnv"
+        verify_command: "direnv --version"
+
+  languages:
+    description: "Programming language runtimes"
+    tools:
+      - name: "bun"
+        description: "Fast JavaScript runtime and package manager"
+        install_method: "script"
+        url: "https://bun.sh/install"
+        verify_command: "bun --version"
+
+      - name: "uv"
+        description: "Fast Python package installer"
+        install_method: "script"
+        url: "https://astral.sh/uv/install.sh"
+        verify_command: "uv --version"
+
+      - name: "rust"
+        description: "Rust programming language"
+        install_method: "script"
+        url: "https://sh.rustup.rs"
+        verify_command: "rustc --version"
+
+      - name: "go"
+        description: "Go programming language"
+        install_method: "official"
+        version: "latest"
+        verify_command: "go version"
+
+  dev_tools:
+    description: "Development utilities"
+    tools:
+      - name: "tmux"
+        description: "Terminal multiplexer"
+        install_method: "apt"
+        package: "tmux"
+        verify_command: "tmux -V"
+
+      - name: "ripgrep"
+        description: "Fast text search tool"
+        install_method: "apt"
+        package: "ripgrep"
+        verify_command: "rg --version"
+
+      - name: "ast-grep"
+        description: "Structural search and replace tool"
+        install_method: "cargo"
+        package: "ast-grep"
+        verify_command: "ast-grep --version"
+
+      - name: "lazygit"
+        description: "Simple terminal UI for git commands"
+        install_method: "github_release"
+        repo: "jesseduffield/lazygit"
+        verify_command: "lazygit --version"
+
+      - name: "bat"
+        description: "Cat clone with syntax highlighting"
+        install_method: "apt"
+        package: "bat"
+        verify_command: "bat --version"
+
+      - name: "neovim"
+        description: "Modern Vim-based editor"
+        install_method: "apt"
+        package: "neovim"
+        verify_command: "nvim --version"
+
+  coding_agents:
+    description: "AI coding assistants"
+    tools:
+      - name: "claude-code"
+        description: "Anthropic Claude Code CLI"
+        install_method: "npm"
+        package: "@anthropic-ai/claude-code"
+        verify_command: "claude-code --version"
+
+      - name: "codex-cli"
+        description: "OpenAI Codex CLI"
+        install_method: "npm"
+        package: "codex-cli"
+        verify_command: "codex --version"
+
+      - name: "gemini-cli"
+        description: "Google Gemini CLI"
+        install_method: "npm"
+        package: "gemini-cli"
+        verify_command: "gemini --version"
+
+  cloud:
+    description: "Cloud platform tools"
+    tools:
+      - name: "postgresql"
+        description: "PostgreSQL 18 database"
+        install_method: "apt"
+        package: "postgresql-18"
+        verify_command: "psql --version"
+
+      - name: "vault"
+        description: "HashiCorp Vault"
+        install_method: "official"
+        verify_command: "vault version"
+
+      - name: "wrangler"
+        description: "Cloudflare Workers CLI"
+        install_method: "npm"
+        package: "wrangler"
+        verify_command: "wrangler --version"
+
+      - name: "supabase"
+        description: "Supabase CLI"
+        install_method: "npm"
+        package: "supabase"
+        verify_command: "supabase --version"
+
+      - name: "vercel"
+        description: "Vercel CLI"
+        install_method: "npm"
+        package: "vercel"
+        verify_command: "vercel --version"
+
+  dicklesworthstone_stack:
+    description: "Dicklesworthstone coordination tools (8 specialized tools)"
+    tools:
+      - name: "ntm"
+        description: "Named Tmux Manager"
+        install_method: "github_release"
+        repo: "Dicklesworthstone/ntm"
+        verify_command: "ntm --version"
+
+      - name: "mcp_agent_mail"
+        description: "Multi-agent coordination system"
+        install_method: "pip"
+        package: "mcp-agent-mail"
+        verify_command: "mcp-agent-mail --version"
+
+      - name: "ultimate_bug_scanner"
+        description: "Advanced bug detection tool"
+        install_method: "pip"
+        package: "ultimate-bug-scanner"
+        alias: "ubs"
+        verify_command: "ubs --version"
+
+      - name: "beads_viewer"
+        description: "Graph-aware triage engine"
+        install_method: "github_release"
+        repo: "Dicklesworthstone/beads_viewer"
+        alias: "bv"
+        verify_command: "bv --version"
+
+      - name: "coding_agent_session_search"
+        description: "Session context search tool"
+        install_method: "pip"
+        package: "coding-agent-session-search"
+        alias: "cass"
+        verify_command: "cass --version"
+
+      - name: "cass_memory_system"
+        description: "Procedural memory system"
+        install_method: "pip"
+        package: "cass-memory-system"
+        alias: "cm"
+        verify_command: "cm --version"
+
+      - name: "coding_agent_account_manager"
+        description: "Agent account management"
+        install_method: "pip"
+        package: "coding-agent-account-manager"
+        alias: "caam"
+        verify_command: "caam --version"
+
+      - name: "simultaneous_launch_button"
+        description: "Multi-agent launch coordinator"
+        install_method: "pip"
+        package: "simultaneous-launch-button"
+        alias: "slb"
+        verify_command: "slb --version"
+
+# Configuration templates
+configs:
+  shell:
+    zshrc:
+      template: "acfs/shell/.zshrc.template"
+      target: "~/.zshrc"
+    tmux:
+      template: "acfs/tmux/.tmux.conf.template"
+      target: "~/.tmux.conf"
+
+  state_tracking:
+    file: "~/.acfs/state.json"
+    checkpoints:
+      - "ubuntu_upgrade"
+      - "base_packages"
+      - "shell_setup"
+      - "languages"
+      - "dev_tools"
+      - "agents"
+      - "cloud_tools"
+      - "dicklesworthstone_stack"
+      - "final_config"
+
+# Security settings
+security:
+  checksum_verification: true
+  https_only: true
+  checksum_file: "checksums.yaml"
