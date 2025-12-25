@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f2e8;
+  --ink: #111412;
+  --muted: #4c5a52;
+  --accent: #e27a2b;
+  --accent-2: #1e8f8d;
+  --glow: #f2c16a;
+  --card: #ffffff;
+  --border: #e3d7c4;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-glow: var(--glow);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --font-sans: var(--font-sans-base);
+  --font-display: var(--font-display-base);
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(226, 122, 43, 0.18), transparent 60%),
+    radial-gradient(900px 700px at 90% 0%, rgba(30, 143, 141, 0.16), transparent 55%),
+    radial-gradient(600px 500px at 50% 120%, rgba(242, 193, 106, 0.22), transparent 60%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), "Times New Roman", serif;
+}
+
+.glass-card {
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  border: 1px solid var(--border);
+  box-shadow:
+    0 24px 60px rgba(17, 20, 18, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
+}
